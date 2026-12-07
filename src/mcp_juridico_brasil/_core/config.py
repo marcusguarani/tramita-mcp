@@ -1,4 +1,4 @@
-"""Configuração de runtime do mcp-juridico-brasil."""
+"""Configuração de runtime do tramita-mcp."""
 
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
@@ -34,8 +34,15 @@ class Settings(BaseSettings):
     dje_client_id: str = ""
     dje_client_secret: str = ""
     dje_behalf_of_cpf: str = ""
+    dje_permitir_confirmacao_leitura: bool = False
 
-    model_config = SettingsConfigDict(env_file=".env", env_file_encoding="utf-8")
+    model_config = SettingsConfigDict(
+        env_file=".env",
+        env_file_encoding="utf-8",
+        # Ignora variáveis do .env que não são campos desta classe
+        # (ex.: DJE_CERT_PATH, lidas diretamente via os.environ).
+        extra="ignore",
+    )
 
 
 settings = Settings()
