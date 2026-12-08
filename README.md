@@ -350,3 +350,4 @@ MIT. Veja o arquivo [LICENSE](LICENSE).
   <a href="https://marcusguarani.com.br">marcusguarani.com.br</a> ·
   <a href="https://linkedin.com/in/marcusguarani">LinkedIn</a>
 </p>
+
