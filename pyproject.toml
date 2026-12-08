@@ -57,7 +57,12 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+web = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+]
 dev = [
+    "fastapi>=0.115",
     "pytest>=9.0.3",
     "pytest-asyncio>=0.23",
     "pytest-cov>=7.1.0",
@@ -70,6 +75,7 @@ dev = [
 [project.scripts]
 tramita-mcp = "mcp_juridico_brasil.server:main"
 tramita = "mcp_juridico_brasil.cli:main"
+tramita-web = "mcp_juridico_brasil.web.app:main"
 
 [project.urls]
 Homepage = "https://github.com/marcusguarani/tramita-mcp"
@@ -114,6 +120,7 @@ ignore_errors = false
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
 testpaths = ["tests"]
 
 [dependency-groups]

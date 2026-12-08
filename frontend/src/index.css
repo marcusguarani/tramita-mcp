@@ -1,0 +1,67 @@
+@import "tailwindcss";
+@import "@fontsource-variable/public-sans";
+@import "@fontsource-variable/source-serif-4";
+
+@theme {
+  --font-sans: "Public Sans Variable", system-ui, sans-serif;
+  --font-serif: "Source Serif 4 Variable", Georgia, serif;
+
+  /* Paleta do Tramita */
+  --color-tinta: #1a2230; /* texto principal */
+  --color-tinta-suave: #4a5568; /* texto secundário */
+  --color-toga: #1d3557; /* azul institucional, cor principal */
+  --color-toga-escuro: #13243d;
+  --color-toga-claro: #e6ecf5;
+  --color-papel: #f1f3f6; /* fundo da página */
+  --color-linha: #d9dee5; /* bordas e divisores */
+  --color-selo: #e0a526; /* destaque: vencimento, recesso */
+  --color-selo-claro: #fbf1d9;
+  --color-prazo-aberto: #1f7a4d;
+  --color-prazo-hoje: #a86a00;
+  --color-prazo-vencido: #b3261e;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-papel);
+    color: var(--color-tinta);
+    font-family: var(--font-sans);
+    font-feature-settings: "tnum" 1;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-selo);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  ::selection {
+    background-color: var(--color-selo-claro);
+  }
+}
+
+/* Dias de recesso forense no calendário: hachura discreta */
+.dia-recesso {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    var(--color-selo-claro) 0 4px,
+    #f6e2b3 4px 8px
+  );
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .surgir {
+    animation: surgir 360ms ease-out both;
+  }
+  @keyframes surgir {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}

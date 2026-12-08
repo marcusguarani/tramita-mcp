@@ -72,3 +72,7 @@ secrets.env
 
 # MkDocs
 site/
+
+# Frontend (React)
+node_modules/
+*.tsbuildinfo
