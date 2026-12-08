@@ -10,8 +10,7 @@
   <img src="https://img.shields.io/badge/React-19-149eca?logo=react&logoColor=white" alt="React 19">
   <img src="https://img.shields.io/badge/Tailwind_CSS-4-38bdf8?logo=tailwindcss&logoColor=white" alt="Tailwind CSS 4">
   <img src="https://img.shields.io/badge/FastAPI-API-009688?logo=fastapi&logoColor=white" alt="FastAPI">
-  <a href="https://github.com/marcusguarani/tramita-mcp/actions/workflows/ci.yml"><img src="https://github.com/marcusguarani/tramita-mcp/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <img src="https://img.shields.io/badge/testes-272%20passando-2ea44f" alt="272 testes passando">
+  <a href="https://github.com/marcusguarani/tramita-mcp/actions/workflows/ci.yml"><img src="https://github.com/marcusguarani/tramita-mcp/actions/workflows/ci.yml/badge.svg" alt="CI"></a>  
   <a href="LICENSE"><img src="https://img.shields.io/badge/licença-MIT-4fc3f7?labelColor=001f5b" alt="Licença MIT"></a>
 </p>
 
